@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/idsergiu/accs-uk1-shopper-mcp/
+    type: markup
+
+folders:
+  /products/: /products/default
